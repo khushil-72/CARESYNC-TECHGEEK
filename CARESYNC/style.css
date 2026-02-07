@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary: #4e73df;
+    --primary-dark: #2e59d9;
+    --success: #1cc88a;
+    --danger: #e74a3b;
+    --dark: #5a5c69;
+    --light: #f8f9fc;
+    --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    --card-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+* {
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-gradient);
+    margin: 0;
+    min-height: 100vh;
+    color: var(--dark);
+    padding: 20px;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 20px;
+    border-top: 5px solid var(--primary);
+}
+
+h1, h2 {
+    color: var(--primary);
+    text-align: center;
+    margin-top: 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 2rem;
+}
+
+/* --- Form Styling --- */
+.input-group {
+    margin-bottom: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #eaecf4;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    background: #fdfdfd;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    background: white;
+}
+
+/* --- Button Styling --- */
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11);
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+button.secondary {
+    background: white;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+button.danger {
+    background: var(--danger);
+}
+
+button.small-btn {
+    width: auto;
+    padding: 8px 16px;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+/* --- Navbar --- */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* --- List Styling --- */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-left: 4px solid var(--primary);
+}
+
+.med-info strong {
+    font-size: 1.1rem;
+    color: #333;
+    display: block;
+}
+
+.med-details {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* --- Progress Bar --- */
+.progress-container {
+    background: #eaecf4;
+    border-radius: 50px;
+    height: 25px;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-bar {
+    background: var(--success);
+    height: 100%;
+    width: 0%;
+    text-align: center;
+    color: white;
+    line-height: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* --- Status Badges --- */
+.badge {
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge.taken { background: #d4edda; color: #155724; }
+.badge.pending { background: #f8d7da; color: #721c24; }
+
+/* --- Elderly Large Mode --- */
+.elderly-mode li {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+}
+
+.elderly-mode .med-info strong { font-size: 1.5rem; }
+.elderly-mode .med-details { font-size: 1.2rem; margin: 10px 0; }
+.elderly-mode button { background: var(--success); font-size: 1.2rem; padding: 20px; }
+
+/* --- Auth Toggle Links --- */
+.toggle-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.toggle-link span {
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.hidden { display: none; }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CareSync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+<div class="container">
+    <div class="card" style="max-width: 400px; margin: 0 auto;">
+        
+        <div id="loginBox">
+            <div style="font-size: 50px; text-align: center; margin-bottom: 10px;">🔐</div>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Please enter your credentials</p>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="text" id="loginUser" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="loginPass" placeholder="Password" required>
+                </div>
+                <p id="loginError" style="color: red; text-align: center; display: none;">Invalid Username or Password</p>
+                <button type="submit">Login</button>
+            </form>
+
+            <div class="toggle-link">
+                Don't have an account? <span onclick="toggleForms()">Sign Up</span>
+            </div>
+        </div>
+
+        <div id="signupBox" class="hidden">
+            <div style="font-size: 50px; text-align: center; margin-bottom: 10px;">📝</div>
+            <h2>Create Account</h2>
+            <p class="subtitle">Join CareSync today</p>
+            
+            <form id="signupForm">
+                <div class="input-group">
+                    <input type="text" id="regUser" placeholder="Choose a Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="regPass" placeholder="Choose a Password" required>
+                </div>
+                <div class="input-group">
+                    <select id="regRole" required>
+                        <option value="" disabled selected>Select Your Role</option>
+                        <option value="caregiver">Caregiver (Admin)</option>
+                        <option value="elderly">Elderly User</option>
+                    </select>
+                </div>
+                <button type="submit" class="secondary">Register Now</button>
+            </form>
+
+            <div class="toggle-link">
+                Already have an account? <span onclick="toggleForms()">Login</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
